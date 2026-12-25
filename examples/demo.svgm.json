@@ -1,0 +1,170 @@
+{
+  "format": "rona-svg-motion",
+  "version": 1,
+  "name": "Demo Pulse",
+  "document": {
+    "width": 800,
+    "height": 640,
+    "duration": 4,
+    "loop": true,
+    "background": "transparent",
+    "elements": [
+      {
+        "id": "el-card",
+        "name": "Orbit Frame",
+        "type": "rect",
+        "attrs": { "x": 90, "y": 80, "width": 130, "height": 60, "rx": 16, "ry": 16 },
+        "fill": "none",
+        "stroke": "#e6fff8",
+        "strokeWidth": 5,
+        "opacity": 1,
+        "tx": 0,
+        "ty": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "visible": true,
+        "locked": false
+      },
+      {
+        "id": "el-orb",
+        "name": "Pulse Orb",
+        "type": "circle",
+        "attrs": { "cx": 400, "cy": 300, "r": 90 },
+        "fill": "url(#grad-demo-orb)",
+        "stroke": "none",
+        "strokeWidth": 4,
+        "opacity": 1,
+        "tx": 0,
+        "ty": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "visible": true,
+        "locked": false
+      },
+      {
+        "id": "el-zig",
+        "name": "Wave Line",
+        "type": "path",
+        "attrs": { "d": "M 220 560 L 300 500 L 380 560 L 460 500 L 540 560" },
+        "fill": "none",
+        "stroke": "#4fe6da",
+        "strokeWidth": 8,
+        "opacity": 1,
+        "tx": 0,
+        "ty": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "visible": true,
+        "locked": false
+      },
+      {
+        "id": "el-title",
+        "name": "Title",
+        "type": "text",
+        "attrs": {
+          "x": 400,
+          "y": 170,
+          "text": "RONA",
+          "fontSize": 68,
+          "fontFamily": "Segoe UI, sans-serif",
+          "fontWeight": 800,
+          "textAnchor": "middle"
+        },
+        "fill": "#f3f6f9",
+        "stroke": "none",
+        "strokeWidth": 4,
+        "opacity": 1,
+        "tx": 0,
+        "ty": 0,
+        "rotation": 0,
+        "scaleX": 1,
+        "scaleY": 1,
+        "visible": true,
+        "locked": false
+      }
+    ],
+    "gradients": [
+      {
+        "id": "grad-demo-orb",
+        "type": "linear",
+        "name": "Mint Orb",
+        "x1": 0,
+        "y1": 0,
+        "x2": 1,
+        "y2": 1,
+        "cx": 0.5,
+        "cy": 0.5,
+        "r": 0.5,
+        "stops": [
+          { "id": "gstop-demo-1", "offset": 0, "color": "#b8ffe9", "opacity": 1 },
+          { "id": "gstop-demo-2", "offset": 0.55, "color": "#4fe6da", "opacity": 0.95 },
+          { "id": "gstop-demo-3", "offset": 1, "color": "#1e3a8a", "opacity": 0.9 }
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "tr-orb-sx",
+        "elementId": "el-orb",
+        "property": "scaleX",
+        "keyframes": [
+          { "id": "k1", "time": 0, "value": 1, "easing": [0.42, 0, 0.58, 1] },
+          { "id": "k2", "time": 2, "value": 1.25, "easing": "linear" },
+          { "id": "k3", "time": 4, "value": 1, "easing": "linear" }
+        ]
+      },
+      {
+        "id": "tr-orb-sy",
+        "elementId": "el-orb",
+        "property": "scaleY",
+        "keyframes": [
+          { "id": "k1", "time": 0, "value": 1, "easing": [0.42, 0, 0.58, 1] },
+          { "id": "k2", "time": 2, "value": 1.25, "easing": "linear" },
+          { "id": "k3", "time": 4, "value": 1, "easing": "linear" }
+        ]
+      },
+      {
+        "id": "tr-orb-op",
+        "elementId": "el-orb",
+        "property": "opacity",
+        "keyframes": [
+          { "id": "k1", "time": 0, "value": 1, "easing": [0, 0, 0.58, 1] },
+          { "id": "k2", "time": 2, "value": 0.65, "easing": "linear" },
+          { "id": "k3", "time": 4, "value": 1, "easing": "linear" }
+        ]
+      },
+      {
+        "id": "tr-card-rot",
+        "elementId": "el-card",
+        "property": "rotation",
+        "keyframes": [
+          { "id": "k1", "time": 0, "value": 0, "easing": "linear" },
+          { "id": "k2", "time": 4, "value": 360, "easing": "linear" }
+        ]
+      },
+      {
+        "id": "tr-zig-tx",
+        "elementId": "el-zig",
+        "property": "tx",
+        "keyframes": [
+          { "id": "k1", "time": 0, "value": -40, "easing": [0.25, 0.1, 0.25, 1] },
+          { "id": "k2", "time": 2, "value": 40, "easing": "linear" },
+          { "id": "k3", "time": 4, "value": -40, "easing": "linear" }
+        ]
+      },
+      {
+        "id": "tr-title-op",
+        "elementId": "el-title",
+        "property": "opacity",
+        "keyframes": [
+          { "id": "k1", "time": 0, "value": 0, "easing": [0, 0, 0.58, 1] },
+          { "id": "k2", "time": 1.2, "value": 1, "easing": "linear" },
+          { "id": "k3", "time": 4, "value": 1, "easing": "linear" }
+        ]
+      }
+    ]
+  }
+}
