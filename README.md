@@ -7,6 +7,8 @@ hasilnya bisa langsung dibuka di editor SVG live RONA.
 > Proyek ini berdiri sendiri di `C:\Users\holut\OneDrive\Documents\SYNTETIKA ENGINE\Rona SVG Motion`
 > dan tidak mengubah kode RONA.
 
+**Demo online:** https://danartriyudistira.github.io/rona-svg-motion/
+
 ## Menjalankan
 
 Cara termudah (Windows): klik dua kali / jalankan dari terminal:
